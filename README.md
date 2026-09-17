@@ -5,33 +5,33 @@
 ## 工具与中间件
 
 ### 代码管理
-- **GitLab** —— 代码仓库、版本管理及项目协作
+- **[GitLab](https://github.com/Panda69Ken/linux-devops-stack/blob/master/GitLab_Rocky9_install.md)** —— 代码仓库、版本管理及项目协作
 
 ### Web / 反向代理
-- **Nginx** —— Web 服务器、反向代理及负载均衡
+- **[Nginx](https://github.com/Panda69Ken/linux-devops-stack/blob/master/Nginx_Rocky9_install.md)** —— Web 服务器、反向代理及负载均衡
 
 ### 配置与服务治理
-- **Apollo** —— 分布式配置中心
-- **Consul** —— 服务注册发现、配置管理及服务治理
+- **[Apollo](https://github.com/Panda69Ken/linux-devops-stack/blob/master/Apollo_Rocky9_install.md)** —— 分布式配置中心
+- **[Consul](https://github.com/Panda69Ken/linux-devops-stack/blob/master/Consul_Rocky9_install.md)** —— 服务注册发现、配置管理及服务治理
 
 ### CI/CD 与容器化
-- **Jenkins** —— 持续集成与持续交付（CI/CD）
-- **Docker** —— 容器化运行环境
-- **Harbor** —— Docker 镜像仓库及镜像管理
+- **[Jenkins](https://github.com/Panda69Ken/linux-devops-stack/blob/master/Jenkins_Rocky9_install.md)** —— 持续集成与持续交付（CI/CD）
+- **[Docker](https://github.com/Panda69Ken/linux-devops-stack/blob/master/Docker_Rocky9_install.md)** —— 容器化运行环境
+- **[Harbor](https://github.com/Panda69Ken/linux-devops-stack/blob/master/Harbor_Rocky9_install.md)** —— Docker 镜像仓库及镜像管理
 
 ### 日志与搜索
-- **Elasticsearch** —— 分布式搜索与数据分析
-- **Kibana** —— Elasticsearch 数据可视化与管理
-- **Logstash** —— 日志采集、处理及数据传输
+- **[Elasticsearch](https://github.com/Panda69Ken/linux-devops-stack/blob/master/Elasticsearch_Rocky9_install.md)** —— 分布式搜索与数据分析
+- **[Kibana](https://github.com/Panda69Ken/linux-devops-stack/blob/master/Kibana_Rocky9_install.md)** —— Elasticsearch 数据可视化与管理
+- **[Logstash](https://github.com/Panda69Ken/linux-devops-stack/blob/master/Logstash_Rocky9_install.md)** —— 日志采集、处理及数据传输
 
 ### 消息队列
-- **RabbitMQ** —— 高可靠消息队列及异步消息处理
+- **[RabbitMQ](https://github.com/Panda69Ken/linux-devops-stack/blob/master/RabbitMQ_Rocky9_install.md)** —— 高可靠消息队列及异步消息处理
 
 ### 数据库
-- **MySQL** —— 关系型数据库
-- **PostgreSQL** —— 关系型数据库
-- **MongoDB** —— NoSQL 文档型数据库
-- **Redis** —— 高性能缓存、键值存储及分布式数据处理
+- **[MySQL](https://github.com/Panda69Ken/linux-devops-stack/blob/master/MySQL_Rocky9_install.md)** —— 关系型数据库
+- **[PostgreSQL](https://github.com/Panda69Ken/linux-devops-stack/blob/master/PostgreSQL_Rocky9_install.md)** —— 关系型数据库
+- **[MongoDB](https://github.com/Panda69Ken/linux-devops-stack/blob/master/MongoDB_Rocky9_install.md)** —— NoSQL 文档型数据库
+- **[Redis](https://github.com/Panda69Ken/linux-devops-stack/blob/master/Redis_Rocky9_install.md)** —— 高性能缓存、键值存储及分布式数据处理
 
 ---
 
@@ -39,15 +39,4 @@
 
 本文档主要用于记录上述软件在 Linux 环境中的安装、配置、启动、停止、开机自启及基本使用方法。
 
-后续可根据实际使用情况，逐步补充各组件的：
-
-- 安装方式
-- 国内镜像源配置
-- 服务配置
-- `systemd` 服务管理
-- 防火墙端口配置
-- 数据目录及权限配置
-- 开机自启动
-- 基础使用与常用命令
-- Docker 部署方式
-- 开发环境与生产环境配置建议
+后续逐步补充其他需要使用的工具
