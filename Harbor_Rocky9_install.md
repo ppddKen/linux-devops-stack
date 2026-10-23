@@ -28,7 +28,7 @@ Harbor 的主配置文件为 harbor.yml.tmpl，我们复制一份并修改：
 
 ````base
 cp harbor.yml.tmpl harbor.yml
-vi harbor.yml
+vim harbor.yml
 ````
 
 基础配置项
@@ -86,12 +86,14 @@ sudo ./install.sh --with-chartmuseum --with-trivy
 
 配置 Docker 客户端（如使用 HTTP）
 
-如果 Harbor 使用 HTTP 协议（非 HTTPS），Docker 客户端默认会拒绝推送/拉取。需要在每台客户端机器上配置 insecure-registries：
+**注意：** 如果 Harbor 使用 HTTP 协议（非 HTTPS），Docker 客户端默认会拒绝推送/拉取。需要在每台客户端机器上配置 **insecure-registries**：
 
 编辑或创建
 
 ````base
-/etc/docker/daemon.json：
+sudo vim /etc/docker/daemon.json
+
+/etc/docker/daemon.json
 {
 	"insecure-registries": ["服务器IP:端口"]
 }
@@ -115,7 +117,7 @@ docker-compose ps
 
 检查输出中所有容器的状态，确认它们是不是都是 Up（运行中）状态。
 
-harbor-proxy、harbor-core、harbor-registry、harbor-db、harbor-jobservice、harbor-redis、harbor-log
+**harbor-proxy、harbor-core、harbor-registry、harbor-db、harbor-jobservice、harbor-redis、harbor-log**
 
 如果其中有些容器状态是 Exit 或 Restarting，说明 Harbor 的核心服务未能启动。
 
@@ -166,9 +168,9 @@ docker info   # 查看存储驱动、剩余空间等
 在重启 Harbor 后，再次运行：
 
 ````base
-sudo ss -tlnp | grep 8060
+sudo ss -tlnp | grep 8080
 # 或者
-sudo netstat -tlnp | grep 8060
+sudo netstat -tlnp | grep 8080
 ````
 
 如果此时出现监听记录，说明服务已启动；如果仍然没有，重复步骤查看失败容器的日志。

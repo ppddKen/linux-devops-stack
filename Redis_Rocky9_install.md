@@ -62,8 +62,8 @@ wget https://github.com/redis/redis/archive/refs/tags/8.4.2.tar.gz
 ### 3.解压并编译
 
 ````base
-tar -xzf redis-7.4.1.tar.gz
-cd redis-7.4.1
+tar -xzf 8.4.2.tar.gz
+cd redis-8.4.2
 make
 ````
 
@@ -133,7 +133,7 @@ cp redis.conf /data/redis/conf/6379.conf
 ### 3. 启动 Redis
 
 ````base
-redis-server /data/conf/63920.conf
+redis-server /data/redis/conf/6379.conf
 ````
 
 ### 4. 验证连接
@@ -174,8 +174,8 @@ After=network.target
 [Service]
 # 如果配置文件中 daemonize 为 yes，使用 forking；如果 daemonize 为 no，使用 simple
 Type=forking
-ExecStart=/usr/local/bin/redis-server /data/redis/conf/63920.conf
-ExecStop=/usr/local/bin/redis-cli -p 6379 -a "wnOTA2cZ1BpVZMJgK1ZB" shutdown
+ExecStart=/usr/local/bin/redis-server /data/redis/conf/6379.conf
+ExecStop=/usr/local/bin/redis-cli -p 6379 -a "你的密码" shutdown
 Restart=always
 User=root
 Group=root
@@ -217,7 +217,7 @@ sudo systemctl enable redis
 防火墙配置：如果你的服务器开启了防火墙（如 firewalld），记得放行你设置的 Redis 端口（如 6379）：
 
 ````base
-firewall-cmd --zone=public --add-port=63920/tcp --permanent
+firewall-cmd --zone=public --add-port=6379/tcp --permanent
 firewall-cmd --reload
 ````
 
